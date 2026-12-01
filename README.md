@@ -2,10 +2,6 @@
 
 An end-to-end data analytics project that turns a raw **9,668-title Amazon Prime Video dataset** into an interactive **Power BI dashboard**, styled in the Prime Video look and feel. The pipeline goes from raw CSV → **SQL cleaning in MySQL** → **Power BI visualisation**.
 
-![Dashboard Preview](Screentshots/Amazon_Prime_Video_Analytics.png)
-
----
-
 ## 📌 Project Overview
 
 Streaming platforms add thousands of titles every year. This project answers questions like:
@@ -91,7 +87,7 @@ GROUP BY type;
 
 ## 📸 Screenshots
 
-| Overview |
+| Overview | |
 |---|---|
 | ![Overview](Screenshots/Amazon_Prime_Video_Analytics.png) 
 
